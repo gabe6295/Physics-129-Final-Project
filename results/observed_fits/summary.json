@@ -1,0 +1,83 @@
+{
+  "synthetic": false,
+  "tight_peak_observations_used": true,
+  "peak_window_gev": [
+    120.0,
+    130.0
+  ],
+  "freeze_sha256": "fa30ea8cbb8531eb8f31463b75a0af957552a1b81b0f2218ca73df3707504729",
+  "shared_spectra_sha256": "9a82bd390b7073f7f2e71018242930d326b1cced58276506bb4082b285116b04",
+  "bins_per_category": 19,
+  "event_counts": {
+    "low": {
+      "sideband": 884,
+      "peak": 187
+    },
+    "high": {
+      "sideband": 51,
+      "peak": 18
+    }
+  },
+  "limitations": [
+    "Fixed single-top Higgs acceptance as a function of kappa_t.",
+    "Prior validation found undercoverage at -0.55 and 0.7 for 68%, and 6.75 for 95%.",
+    "Jet resolution changes category yields with nominal MET and diphoton shapes."
+  ],
+  "mu_ttH": {
+    "best_fit": 1.3781162432339322,
+    "q0": 2.5931029217236556,
+    "significance_sigma": 1.6103114362518995,
+    "intervals": {
+      "68": [
+        {
+          "lower": 0.4883578270661096,
+          "upper": 2.4281172509381035,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": 0.0,
+          "upper": 3.636553340393609,
+          "lower_kind": "scan_edge",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    },
+    "local_p_value_asymptotic": 0.05366494191877124
+  },
+  "kappa_t": {
+    "best_fit": 6.045653342706624,
+    "intervals": {
+      "68": [
+        {
+          "lower": -0.846149520292334,
+          "upper": -0.34365502477042936,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 0.6250794424278729,
+          "upper": 3.7860128205644465,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.525484603982775,
+          "upper": 6.479713669313081,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": -1.016845409115167,
+          "upper": 6.7827826161735505,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    }
+  }
+}

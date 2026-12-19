@@ -1,0 +1,118 @@
+{
+  "blinded": true,
+  "tight_peak_observations_used": false,
+  "peak_window_gev": [
+    120.0,
+    130.0
+  ],
+  "control_features": "data/processed/photon_control_full_mass_features",
+  "likelihood": "results/likelihood_analysis",
+  "category_dir": "results/category_optimization",
+  "score_threshold": 0.771308183670044,
+  "continuum_families": {
+    "low": "exponential_quadratic",
+    "high": "exponential"
+  },
+  "control_tight_overlap": 0,
+  "tight_keys_checked_for_overlap": 1140,
+  "control_test_fraction_by_channel": {
+    "hadronic": 0.20009321112319403,
+    "leptonic": 0.20588235294117646
+  },
+  "toys": 1000,
+  "seed": 12908,
+  "categories": [
+    {
+      "category": "low",
+      "control_test_sideband": 1237,
+      "all_control_sideband": 6272,
+      "tight_sideband": 884,
+      "control_sideband_test_fraction": 0.20013566975259886,
+      "control_peak_observed": 1644,
+      "control_peak_predicted": 1521.5786593347611,
+      "control_peak_prediction_fit_error": 71.57439208532135,
+      "control_peak_count_pvalue": 0.13286713286713286,
+      "control_peak_shape_pvalue": 0.1958041958041958,
+      "control_peak_count_difference": 122.42134066523886,
+      "tight_peak_continuum": 219.52980152003693,
+      "sideband_constant_transfer_pvalue": 0.22891580049051666,
+      "sideband_extra_curvature_pvalue": 0.7838075677699672,
+      "proxy_tight_spurious_signal_events": 11.399766067325805,
+      "proxy_tight_control_stat_error_events": 7.561627553993495,
+      "proxy_tight_stat_scale_events": 14.08946604827555,
+      "proxy_tight_bias_over_tight_stat": 0.8090985157468799,
+      "proxy_tight_control_error_over_tight_stat": 0.5366865946576438,
+      "proxy_tight_spurious_signal_pvalue": 0.13186813186813187,
+      "near_sideband_windows_gev": [
+        [
+          115.0,
+          120.0
+        ],
+        [
+          130.0,
+          135.0
+        ]
+      ],
+      "near_sideband_tight_observed": [
+        139,
+        95
+      ],
+      "near_sideband_tight_transferred": [
+        122.12158727900353,
+        90.956692691583
+      ],
+      "near_sideband_tight_prediction_and_counting_errors": [
+        17.556968312255943,
+        15.931643033101462
+      ],
+      "near_sideband_transfer_pvalue": 0.6290622604010105
+    },
+    {
+      "category": "high",
+      "control_test_sideband": 72,
+      "all_control_sideband": 267,
+      "tight_sideband": 51,
+      "control_sideband_test_fraction": 0.2013074131524338,
+      "control_peak_observed": 97,
+      "control_peak_predicted": 91.81507656659241,
+      "control_peak_prediction_fit_error": 10.846137088453528,
+      "control_peak_count_pvalue": 0.7082917082917083,
+      "control_peak_shape_pvalue": 0.08691308691308691,
+      "control_peak_count_difference": 5.18492343340759,
+      "tight_peak_continuum": 12.958747637613238,
+      "sideband_constant_transfer_pvalue": 0.6195142790982706,
+      "sideband_extra_curvature_pvalue": null,
+      "proxy_tight_spurious_signal_events": -1.160339277860123,
+      "proxy_tight_control_stat_error_events": 1.2756293957142144,
+      "proxy_tight_stat_scale_events": 2.824616338537589,
+      "proxy_tight_bias_over_tight_stat": -0.41079535724164035,
+      "proxy_tight_control_error_over_tight_stat": 0.4516115616518228,
+      "proxy_tight_spurious_signal_pvalue": 0.3336663336663337,
+      "near_sideband_windows_gev": [
+        [
+          115.0,
+          120.0
+        ],
+        [
+          130.0,
+          135.0
+        ]
+      ],
+      "near_sideband_tight_observed": [
+        5,
+        6
+      ],
+      "near_sideband_tight_transferred": [
+        12.133075853391734,
+        2.260818671982293
+      ],
+      "near_sideband_tight_prediction_and_counting_errors": [
+        5.185814032118144,
+        2.6072372269750974
+      ],
+      "near_sideband_transfer_pvalue": 0.11767742490601324
+    }
+  ],
+  "transfer_assumption": "The separate nominal sideband fits give a smooth gain from the photon control to tight continuum. The observed peak residual in the disjoint control is transported via this fitted ratio.",
+  "spurious_signal_scope": "Control counting precision at fixed tight continuum, conditional on the transfer; tight peak counts were never read."
+}

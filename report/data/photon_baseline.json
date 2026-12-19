@@ -1,0 +1,88 @@
+{
+  "scope": "Frozen photon quality, acceptance, mass and pT/m cuts; collision sidebands only for inference.",
+  "mc_weights": "Uncorrected signed base weights, matched to the category-optimization convention.",
+  "selected": {
+    "ggH": {
+      "entries": 54160,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 1042.486889122344,
+      "peak_mc_sumw2": 20.973082219871667,
+      "sumw": 1081.1034523437115
+    },
+    "ggZH": {
+      "entries": 12436,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 3.060207809144286,
+      "peak_mc_sumw2": 0.0007692518346597467,
+      "sumw": 3.126067382496988
+    },
+    "W-H": {
+      "entries": 53306,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 10.480395909185622,
+      "peak_mc_sumw2": 0.0021540410733745046,
+      "sumw": 10.743153781493678
+    },
+    "W+H": {
+      "entries": 26354,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 14.876155938040672,
+      "peak_mc_sumw2": 0.008751285383249673,
+      "sumw": 15.249576858983016
+    },
+    "ZH": {
+      "entries": 18696,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 14.263731598230535,
+      "peak_mc_sumw2": 0.011499798856795652,
+      "sumw": 14.692733960344604
+    },
+    "tHjb": {
+      "entries": 9670,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 0.06026827639335573,
+      "peak_mc_sumw2": 4.3498330600990295e-06,
+      "sumw": 0.06134058587886682
+    },
+    "ttH": {
+      "entries": 12774,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 9.97886360432889,
+      "peak_mc_sumw2": 0.033806040853547915,
+      "sumw": 10.151394212510304
+    },
+    "VBF": {
+      "entries": 22540,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 84.533600103205,
+      "peak_mc_sumw2": 0.33119007912393494,
+      "sumw": 87.17252867896076
+    },
+    "tWH": {
+      "entries": 7797,
+      "lower": 0,
+      "upper": 0,
+      "peak_mc": 0.3305963034570832,
+      "peak_mc_sumw2": 8.857279052960112e-05,
+      "sumw": 0.33737453201548095
+    },
+    "collision": {
+      "entries": 228498,
+      "lower": 105326,
+      "upper": 76499,
+      "peak_mc": 0.0,
+      "peak_mc_sumw2": 0.0,
+      "sumw": 0.0
+    }
+  },
+  "continuum_transfer": 0.25733497244510173,
+  "slope_per_gev": -0.03204742558331203
+}

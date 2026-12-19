@@ -1,0 +1,134 @@
+{
+  "blinded": true,
+  "inference": "expected only",
+  "model": "C",
+  "continuum_families": {
+    "low": "exponential_quadratic",
+    "high": "exponential"
+  },
+  "continuum_bias_model": "control",
+  "likelihood_dir": "results/likelihood_analysis",
+  "coupling_dir": "results/coupling_analysis",
+  "coupling_scan_max_grid_spacing": 0.05,
+  "nuisance_model": "Unit Gaussians, log-normal rate response, normalized ttH Gaussian shape morph, and additive spurious signal",
+  "theory_correlation": "Common BR, rate correlation across categories, common WH charge and common single-top Higgs priors; independent remaining inclusive rates",
+  "fit_scope": "SM Asimov profile intervals conditional on the available nuisance model and nominal continuum families",
+  "unresolved_before_unblinding": [
+    "Analysis-specific detector efficiency and migration variations for photons, jets, leptons and b-tags; trigger and pile-up calibration.",
+    "Validated generator, shower, PDF and scale effects on acceptance and category migration; the inclusive rate priors do not cover those effects.",
+    "Resonant-background mass-shape variations and coupling-dependent acceptances, especially for the single-top Higgs modes.",
+    "A more precise, nonnegative diphoton-width parameterization near the rounded-model cancellation, and validated parameter correlations."
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "mu_ttH": {
+    "statistical_only": {
+      "intervals": {
+        "68": [
+          0.22798482373778242,
+          1.933993304368287
+        ],
+        "95": [
+          0.0,
+          2.9918533919048342
+        ]
+      },
+      "expected_asymptotic_significance": 1.3401296053078322
+    },
+    "all_available": {
+      "intervals": {
+        "68": [
+          0.11154860988439691,
+          2.0472981017806835
+        ],
+        "95": [
+          0.0,
+          3.2534942247812313
+        ]
+      },
+      "expected_asymptotic_significance": 1.135720977659612
+    }
+  },
+  "kappa_t": {
+    "statistical_only": {
+      "68": [
+        {
+          "lower": -0.7763475025573306,
+          "upper": -0.23765300617721075,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 0.4345566232709022,
+          "upper": 3.7882520154727586,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.687618774827167,
+          "upper": 6.5476298764476715,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": -0.9622657002603191,
+          "upper": 4.351231247835838,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "model_edge"
+        },
+        {
+          "lower": 5.220197323592733,
+          "upper": 6.889145356872728,
+          "lower_kind": "model_edge",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    },
+    "all_available": {
+      "68": [
+        {
+          "lower": -0.8058676073530463,
+          "upper": -0.13590943029066285,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 0.30145097336696236,
+          "upper": 3.9301196274921377,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.5770239529853285,
+          "upper": 6.593530424953561,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": -1.0107091735616007,
+          "upper": 4.351231247835838,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "model_edge"
+        },
+        {
+          "lower": 5.220197323592733,
+          "upper": 6.9757558378990465,
+          "lower_kind": "model_edge",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    }
+  },
+  "nuisance_count": 31,
+  "sm_joint_deviance_with_available_systematics": 1.1102230246251565e-16,
+  "poisson_coverage": null,
+  "kappa_t_calibration": null
+}

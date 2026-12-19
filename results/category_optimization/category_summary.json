@@ -1,0 +1,111 @@
+{
+  "inclusive_z_asimov": 0.36606910079757116,
+  "tight_sideband_counts": [
+    492,
+    443
+  ],
+  "validation_control_counts": [
+    712,
+    595
+  ],
+  "continuum_slope_per_gev": -0.02509747568361162,
+  "continuum_peak_to_sideband_ratio": 0.25550164608005627,
+  "validation_signal_scales": {
+    "hadronic": 4.999022482893451,
+    "leptonic": 5.0
+  },
+  "models": {
+    "C": {
+      "model": "C",
+      "control_percentile": 95.10328997704667,
+      "threshold": 0.771308183670044,
+      "low_signal": 1.6838994298457055,
+      "low_resonant": 4.7296260133,
+      "low_continuum": 227.1158860390346,
+      "low_expected_lower": 471.96067415730334,
+      "low_expected_upper": 416.94117647058823,
+      "high_signal": 4.058145435532035,
+      "high_resonant": 0.5104780556335854,
+      "high_continuum": 11.778153045818007,
+      "high_expected_lower": 20.03932584269663,
+      "high_expected_upper": 26.058823529411764,
+      "passes_scan_requirements": true,
+      "combined_z_asimov": 1.106895464371023
+    },
+    "C_no_mass_ratios": {
+      "model": "C_no_mass_ratios",
+      "control_percentile": 94.6442234123948,
+      "threshold": 0.7551776170730591,
+      "low_signal": 1.9138966035829288,
+      "low_resonant": 5.014170281478886,
+      "low_continuum": 225.98817834412048,
+      "low_expected_lower": 471.2696629213483,
+      "low_expected_upper": 413.218487394958,
+      "high_signal": 3.8281482617948117,
+      "high_resonant": 0.22593378745469841,
+      "high_continuum": 12.905860740732109,
+      "high_expected_lower": 20.730337078651687,
+      "high_expected_upper": 29.781512605042014,
+      "passes_scan_requirements": true,
+      "combined_z_asimov": 1.0182489325248512
+    }
+  },
+  "baseline": "C",
+  "assigned_rows": 16362,
+  "tight_inclusive_closure": [
+    {
+      "model": "C",
+      "region": "tight_sideband",
+      "channel": "inclusive",
+      "entries": 935,
+      "score_mass_spearman": 0.036834828269517776,
+      "binned_shape_pvalue": 0.9556044395560443,
+      "minimum_count_in_category_and_sideband": 25,
+      "meets_minimum_tight_counts": true
+    },
+    {
+      "model": "C_no_mass_ratios",
+      "region": "tight_sideband",
+      "channel": "inclusive",
+      "entries": 935,
+      "score_mass_spearman": 0.052451986020445526,
+      "binned_shape_pvalue": 0.9795020497950205,
+      "minimum_count_in_category_and_sideband": 28,
+      "meets_minimum_tight_counts": true
+    }
+  ],
+  "bdt_dir": "models/bdt_training",
+  "subset": false,
+  "sidebands_gev": [
+    [
+      "lower",
+      105.0,
+      120.0
+    ],
+    [
+      "upper",
+      130.0,
+      160.0
+    ]
+  ],
+  "peak_window_gev": [
+    120.0,
+    130.0
+  ],
+  "min_sideband_events": 20,
+  "category_rule": "high if score >= threshold; low otherwise",
+  "scan_thresholds": "Distinct validation-control scores. Percentile is the fraction strictly below the threshold.",
+  "shape_trials": 10000,
+  "shape_seed": 4207,
+  "scan_metric": "Combined two-category known-background Asimov counting significance",
+  "continuum_model": "Pooled tight sideband exponential, allocated by validation-control acceptance in each sideband",
+  "target_luminosity_fb_inverse": 36.1,
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.0",
+    "scipy": "1.18.0",
+    "xgboost": "3.4.1"
+  }
+}

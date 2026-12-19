@@ -1,0 +1,37 @@
+# Exclude downloaded raw ATLAS data. Retain processed data and trained models.
+/data/raw/
+
+# Environments, Python bytecode, and tool caches
+.venv/
+venv/
+env/
+.env
+.env.local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+/build/
+/dist/
+
+# Local tooling, editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
+
+# Locally packaged submissions
+/*.tar
+/*.tar.gz
+/*.tgz
+/report/*.tar
+/report/*.tar.gz
+/report/*.tgz

@@ -1,0 +1,218 @@
+{
+  "models": {
+    "A": {
+      "file": "bdt_A.ubj",
+      "features": [
+        "n_jets",
+        "n_bjets",
+        "n_leptons",
+        "ht_jets",
+        "met",
+        "ht_bjets",
+        "ht_bjets_fraction",
+        "jet1_pt",
+        "jet2_pt",
+        "bjet1_pt",
+        "bjet2_pt",
+        "lepton1_pt",
+        "lepton2_pt",
+        "photon1_pt_over_mgg",
+        "photon2_pt_over_mgg",
+        "diphoton_pt_over_mgg",
+        "diphoton_eta"
+      ],
+      "best_iteration": 288,
+      "validation_logloss": 0.35186663304756643
+    },
+    "B": {
+      "file": "bdt_B.ubj",
+      "features": [
+        "n_jets",
+        "n_bjets",
+        "n_leptons",
+        "ht_jets",
+        "met",
+        "ht_bjets",
+        "ht_bjets_fraction",
+        "jet1_pt",
+        "jet2_pt",
+        "bjet1_pt",
+        "bjet2_pt",
+        "lepton1_pt",
+        "lepton2_pt",
+        "photon1_pt_over_mgg",
+        "photon2_pt_over_mgg",
+        "diphoton_pt_over_mgg",
+        "diphoton_eta",
+        "best_mjj",
+        "best_mbjj",
+        "lepton_met_mt"
+      ],
+      "best_iteration": 305,
+      "validation_logloss": 0.34452011803604776
+    },
+    "C": {
+      "file": "bdt_C.ubj",
+      "features": [
+        "n_jets",
+        "n_bjets",
+        "n_leptons",
+        "ht_jets",
+        "met",
+        "ht_bjets",
+        "ht_bjets_fraction",
+        "jet1_pt",
+        "jet2_pt",
+        "bjet1_pt",
+        "bjet2_pt",
+        "lepton1_pt",
+        "lepton2_pt",
+        "photon1_pt_over_mgg",
+        "photon2_pt_over_mgg",
+        "diphoton_pt_over_mgg",
+        "diphoton_eta",
+        "deltaR_bb",
+        "deltaR_min_diphoton_bjet",
+        "deltaR_min_lepton_bjet",
+        "best_mjj",
+        "best_mbjj",
+        "lepton_met_mt",
+        "sphericity",
+        "aplanarity"
+      ],
+      "best_iteration": 377,
+      "validation_logloss": 0.3262483546281424
+    },
+    "C_no_mass_ratios": {
+      "file": "bdt_C_no_mass_ratios.ubj",
+      "features": [
+        "n_jets",
+        "n_bjets",
+        "n_leptons",
+        "ht_jets",
+        "met",
+        "ht_bjets",
+        "ht_bjets_fraction",
+        "jet1_pt",
+        "jet2_pt",
+        "bjet1_pt",
+        "bjet2_pt",
+        "lepton1_pt",
+        "lepton2_pt",
+        "diphoton_eta",
+        "deltaR_bb",
+        "deltaR_min_diphoton_bjet",
+        "deltaR_min_lepton_bjet",
+        "best_mjj",
+        "best_mbjj",
+        "lepton_met_mt",
+        "sphericity",
+        "aplanarity"
+      ],
+      "best_iteration": 269,
+      "validation_logloss": 0.3548124342693308
+    }
+  },
+  "validation_reference": "C",
+  "reference_rule": "Minimum class-balanced validation logloss, before reading held-out metrics.",
+  "split_counts": {
+    "train": {
+      "ttH/hadronic": 3068,
+      "ttH/leptonic": 1503,
+      "continuum_control/hadronic": 3862,
+      "continuum_control/leptonic": 61
+    },
+    "validation": {
+      "ttH/hadronic": 1023,
+      "ttH/leptonic": 501,
+      "continuum_control/hadronic": 1287,
+      "continuum_control/leptonic": 20
+    },
+    "test": {
+      "ttH/hadronic": 1023,
+      "ttH/leptonic": 501,
+      "continuum_control/hadronic": 1288,
+      "continuum_control/leptonic": 21
+    }
+  },
+  "training_weight": "Unit event weights scaled to equal total weight per class and mean one within each fitting partition.",
+  "mass_diagnostic_quantiles": [
+    0.5,
+    0.8,
+    0.9
+  ],
+  "mass_diagnostic_score_thresholds": {
+    "A": [
+      0.13087981939315796,
+      0.40983015298843384,
+      0.6269351720809937
+    ],
+    "B": [
+      0.11774103343486786,
+      0.4203422129154204,
+      0.619568407535553
+    ],
+    "C": [
+      0.09997373074293137,
+      0.37899399995803834,
+      0.6410842061042786
+    ],
+    "C_no_mass_ratios": [
+      0.14788177609443665,
+      0.4186641991138457,
+      0.6068146586418154
+    ]
+  },
+  "collision_sidebands_gev": [
+    [
+      "lower",
+      105.0,
+      120.0
+    ],
+    [
+      "upper",
+      130.0,
+      160.0
+    ]
+  ],
+  "profile_minimum_entries": 5,
+  "subset": false,
+  "max_events_per_stratum": null,
+  "tight_features": "data/processed/features",
+  "control_features": "data/processed/photon_control_features",
+  "seed": 42,
+  "split_fractions": {
+    "train": 0.6,
+    "validation": 0.2,
+    "test": 0.2
+  },
+  "parameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "n_estimators": 500,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0,
+    "reg_lambda": 1,
+    "tree_method": "hist",
+    "early_stopping_rounds": 30,
+    "random_state": 42,
+    "n_jobs": 4
+  },
+  "physical_weight": "weight_base",
+  "target_luminosity_fb_inverse": 36.1,
+  "btag_working_point_percent": 70,
+  "checked_control_tight_overlap": 0,
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.0",
+    "scipy": "1.18.0",
+    "scikit_learn": "1.9.0",
+    "xgboost": "3.4.1"
+  }
+}

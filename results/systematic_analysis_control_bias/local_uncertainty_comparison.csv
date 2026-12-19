@@ -1,0 +1,15 @@
+parameter,included_uncertainty,local_sigma_at_sm
+mu_ttH,statistical_only,0.8511080795811169
+kappa_t,statistical_only,0.5982951322919632
+mu_ttH,all_available,0.9583459761097054
+kappa_t,all_available,0.6825176426453516
+mu_ttH,continuum_bias,0.9501528496789491
+kappa_t,continuum_bias,0.6767632262284232
+mu_ttH,finite_mc,0.8535733415870055
+kappa_t,finite_mc,0.5999146059116981
+mu_ttH,inclusive_theory,0.8570108191691862
+kappa_t,inclusive_theory,0.6023790335606097
+mu_ttH,luminosity,0.8519090680080399
+kappa_t,luminosity,0.5988968364938139
+mu_ttH,signal_template,0.851121454412987
+kappa_t,signal_template,0.5983239468266744

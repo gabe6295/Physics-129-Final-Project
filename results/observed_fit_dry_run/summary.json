@@ -1,0 +1,65 @@
+{
+  "synthetic": true,
+  "tight_peak_observations_used": false,
+  "seed": 12913,
+  "injected_sm_mu_and_kappa": 1.0,
+  "shared_spectra_sha256": "96e72808b90ece9ec9d58054597356413c08f70e366609750c3da8d089a0d3a4",
+  "freeze_sha256": "fa30ea8cbb8531eb8f31463b75a0af957552a1b81b0f2218ca73df3707504729",
+  "bins_per_category": 19,
+  "mu_ttH": {
+    "best_fit": 1.036115709356206,
+    "q0": 1.7097815388076185,
+    "significance_sigma": 1.3075861496695422,
+    "intervals": {
+      "68": [
+        {
+          "lower": 0.22792515586366366,
+          "upper": 1.9925457498734016,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": 0.0,
+          "upper": 3.1021136225880452,
+          "lower_kind": "scan_edge",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    }
+  },
+  "kappa_t": {
+    "best_fit": 5.898728336239145,
+    "intervals": {
+      "68": [
+        {
+          "lower": -0.7728352832520611,
+          "upper": -0.23320023121379038,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 0.44539124501012345,
+          "upper": 3.960576249403327,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.392748843965935,
+          "upper": 6.368646992527567,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": -0.9592202268754502,
+          "upper": 6.63961953799616,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "blinded": true,
+  "inference": "expected only",
+  "likelihood_dir": "results/likelihood_analysis",
+  "model": "C",
+  "subset": false,
+  "target_luminosity_fb_inverse": 36.1,
+  "score_threshold": 0.771308183670044,
+  "continuum_families": {
+    "low": "exponential_quadratic",
+    "high": "exponential"
+  },
+  "model_assumptions": "Only the scalar top Yukawa varies; SM decay modes and loop particles; fixed per-mode efficiencies and shapes.",
+  "uncertainty_scope": "Counting statistics with profiled continua and asymptotic profile-likelihood thresholds.",
+  "invalid_region_treatment": "Negative partial widths or rates are outside the rounded model, with no profile or exclusion assigned.",
+  "nominal_mode_dsids": {
+    "ttH": "346189",
+    "tHjb": "346188",
+    "tWH": "346486",
+    "ggH": "343981",
+    "VBF": "346214",
+    "ZH": "345319",
+    "ggZH": "345061",
+    "W+H": "345318",
+    "W-H": "345317"
+  },
+  "diphoton_br_sm": 0.00228,
+  "production_coefficients_ascending": {
+    "ttH": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "tHjb": [
+      3.58,
+      -5.21,
+      2.63
+    ],
+    "tWH": [
+      2.309999999999999,
+      -4.219999999999998,
+      2.909999999999999
+    ],
+    "ggH": [
+      0.001996007984031936,
+      -0.03992015968063872,
+      1.037924151696607
+    ],
+    "VBF": [
+      1.0
+    ],
+    "W+H": [
+      1.0
+    ],
+    "W-H": [
+      1.0
+    ],
+    "ZH": [
+      1.0
+    ],
+    "ggZH": [
+      2.411764705882353,
+      -1.8627450980392155,
+      0.45098039215686275
+    ]
+  },
+  "partial_width_coefficients_ascending": {
+    "gammagamma": [
+      1.6060606060606062,
+      -0.6767676767676768,
+      0.07070707070707072
+    ],
+    "gg": [
+      0.01,
+      -0.12,
+      1.11
+    ],
+    "Zgamma": [
+      1.12,
+      -0.12
+    ]
+  },
+  "total_width_coefficients_ascending": [
+    0.9168238181818181,
+    -0.012001030303030303,
+    0.09517721212121212
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "sm_recovery": {
+    "injected_kappa_t": 1.0,
+    "best_fit_kappa_t": 1.0,
+    "twice_delta_nll_at_sm": 0.0
+  },
+  "scan_range": [
+    -10.0,
+    10.0
+  ],
+  "max_grid_spacing": 0.025,
+  "scan_segments": [
+    {
+      "lower": -10.0,
+      "upper": 4.351231247835838,
+      "model_valid": true
+    },
+    {
+      "lower": 4.351231247835838,
+      "upper": 5.220197323592733,
+      "model_valid": false
+    },
+    {
+      "lower": 5.220197323592733,
+      "upper": 9.333333333333334,
+      "model_valid": true
+    },
+    {
+      "lower": 9.333333333333334,
+      "upper": 10.0,
+      "model_valid": false
+    }
+  ],
+  "profile_cutoffs": {
+    "68": 1.0,
+    "95": 3.8414588206941254
+  },
+  "expected_profile_intervals": {
+    "68": [
+      {
+        "lower": -0.7763475025834775,
+        "upper": -0.23765300618078808,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "likelihood_crossing"
+      },
+      {
+        "lower": 0.4345566232366352,
+        "upper": 3.7882520154637387,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "likelihood_crossing"
+      },
+      {
+        "lower": 5.687618774848923,
+        "upper": 6.547629876664361,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "likelihood_crossing"
+      }
+    ],
+    "95": [
+      {
+        "lower": -0.9622657002609459,
+        "upper": 4.351231247835838,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "model_edge"
+      },
+      {
+        "lower": 5.220197323592733,
+        "upper": 6.889145356820495,
+        "lower_kind": "model_edge",
+        "upper_kind": "likelihood_crossing"
+      }
+    ]
+  },
+  "local_minima": [
+    {
+      "kappa_t": -0.556004158873597,
+      "twice_delta_nll": 0.020351047130020117
+    },
+    {
+      "kappa_t": 1.0,
+      "twice_delta_nll": 0.0
+    },
+    {
+      "kappa_t": 3.073720697939741,
+      "twice_delta_nll": 0.0034869649805145952
+    },
+    {
+      "kappa_t": 6.158240619705484,
+      "twice_delta_nll": 0.0038963578391512654
+    }
+  ],
+  "benchmarks": [
+    {
+      "kappa_t": -1.0,
+      "twice_delta_nll": 4.692336053105189,
+      "diphoton_br_ratio": 2.2983697436530575
+    },
+    {
+      "kappa_t": 0.0,
+      "twice_delta_nll": 1.6910840259261652,
+      "diphoton_br_ratio": 1.751765796448913
+    },
+    {
+      "kappa_t": 1.0,
+      "twice_delta_nll": 0.0,
+      "diphoton_br_ratio": 1.0
+    }
+  ]
+}

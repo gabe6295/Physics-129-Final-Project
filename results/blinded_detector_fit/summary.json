@@ -1,0 +1,64 @@
+{
+  "blinded": true,
+  "tight_peak_observations_used": false,
+  "coupling_fit_run": false,
+  "mc_weight": "weight_base times ScaleFactor_BTAG for positive products; matching positive FTAG used in place of negative products",
+  "repaired_btag_in_nominal_template_input": 180,
+  "repaired_btag_in_replay": {
+    "ggH": 2,
+    "ggZH": 7,
+    "W-H": 9,
+    "W+H": 5,
+    "ZH": 3,
+    "tHjb": 70,
+    "ttH": 60,
+    "VBF": 1,
+    "tWH": 50
+  },
+  "continuum_bias": {
+    "low": 14.0,
+    "high": 1.75
+  },
+  "jer_model": "Two independent unit Gaussians, each shared across modes/categories. Per-mode/category yield response is up_ratio ** theta, with reciprocal down. Fixed nominal b-tag factors and MET in shifted replay. Nominal diphoton shapes.",
+  "mu_ttH": {
+    "statistical_only": {
+      "intervals": {
+        "68": [
+          0.2257713266174317,
+          1.9368197840877155
+        ],
+        "95": [
+          0.0,
+          2.998001617486708
+        ]
+      },
+      "expected_significance": 1.335749513295434
+    },
+    "without_jer": {
+      "intervals": {
+        "68": [
+          0.10877502980021111,
+          2.05055670752523
+        ],
+        "95": [
+          0.0,
+          3.2605759852773324
+        ]
+      },
+      "expected_significance": 1.1318984680972415
+    },
+    "with_jer": {
+      "intervals": {
+        "68": [
+          0.10856297578785974,
+          2.0518319129924265
+        ],
+        "95": [
+          0.0,
+          3.2647995164193646
+        ]
+      },
+      "expected_significance": 1.1316531246241248
+    }
+  }
+}

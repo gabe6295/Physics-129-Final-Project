@@ -1,0 +1,88 @@
+{
+  "blinded": true,
+  "inference": "expected only",
+  "model": "C",
+  "continuum_families": {
+    "low": "exponential_quadratic",
+    "high": "exponential"
+  },
+  "mass_model_dir": "results/mass_modeling_bias_check",
+  "subset": false,
+  "peak_window_gev": [
+    120.0,
+    130.0
+  ],
+  "sidebands_gev": [
+    [
+      105.0,
+      120.0
+    ],
+    [
+      130.0,
+      160.0
+    ]
+  ],
+  "edges_gev": [
+    105.0,
+    110.0,
+    115.0,
+    120.0,
+    121.0,
+    122.0,
+    123.0,
+    124.0,
+    125.0,
+    126.0,
+    127.0,
+    128.0,
+    129.0,
+    130.0,
+    135.0,
+    140.0,
+    145.0,
+    150.0,
+    155.0,
+    160.0
+  ],
+  "score_threshold": 0.771308183670044,
+  "target_luminosity_fb_inverse": 36.1,
+  "scope": "Poisson counting statistics with profiled continuum parameters and fixed nominal Higgs templates",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "asimov_recovery": {
+    "0": 0.0,
+    "1": 1.0
+  },
+  "sm_asimov_q0": 1.7959473590225263,
+  "median_expected_significance_asymptotic": 1.3401296053078322,
+  "sm_asimov_mu_profile_68_interval": [
+    0.22798482373778242,
+    1.933993304368287
+  ],
+  "sm_asimov_mu_profile_95_interval": [
+    0.0,
+    2.991853391904864
+  ],
+  "background_asimov_median_expected_cls_95_upper_limit": 1.662584832045595,
+  "poisson_tests": {
+    "toys_per_hypothesis": 1000,
+    "seed": 9209,
+    "null_fraction_q0_zero": 0.51,
+    "null_median_fitted_mu": 0.0,
+    "sm_fitted_mu_quantiles_16_50_84": [
+      0.13078450479257644,
+      1.011035939096347,
+      1.8998361906932684
+    ],
+    "sm_68_profile_interval_empirical_coverage": 0.654,
+    "sm_median_q0": 1.8796434042275827,
+    "null_tail_exceedances_at_sm_median": 83,
+    "null_tail_probability_at_sm_median": 0.08391608391608392,
+    "null_tail_probability_counting_error": 0.008767791898549638,
+    "median_expected_significance_toy_calibrated": 1.3792030179724182
+  }
+}

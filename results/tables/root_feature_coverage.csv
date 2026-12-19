@@ -1,0 +1,76 @@
+group,feature,files_selected,schemas_inspected,files_with_candidate_inputs,files_missing_candidate_inputs,candidate_branch_sets
+alt-mc,n_jets,17,17,17,,jet_pt
+alt-mc,n_bjets,17,17,17,,"jet_pt, jet_btag_quantile"
+alt-mc,n_leptons,17,17,17,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+alt-mc,ht_jets,17,17,17,,jet_pt
+alt-mc,met,17,17,17,,met OR met_met OR met_et
+alt-mc,ht_bjets,17,17,17,,"jet_pt, jet_btag_quantile"
+alt-mc,ht_bjets_fraction,17,17,17,,"jet_pt, jet_btag_quantile"
+alt-mc,jet1_pt,17,17,17,,jet_pt
+alt-mc,jet2_pt,17,17,17,,jet_pt
+alt-mc,bjet1_pt,17,17,17,,"jet_pt, jet_btag_quantile"
+alt-mc,bjet2_pt,17,17,17,,"jet_pt, jet_btag_quantile"
+alt-mc,lepton1_pt,17,17,17,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+alt-mc,lepton2_pt,17,17,17,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+alt-mc,photon1_pt_over_mgg,17,17,17,,"photon_pt, photon_eta, photon_phi, photon_e"
+alt-mc,photon2_pt_over_mgg,17,17,17,,"photon_pt, photon_eta, photon_phi, photon_e"
+alt-mc,diphoton_pt_over_mgg,17,17,17,,"photon_pt, photon_eta, photon_phi, photon_e"
+alt-mc,diphoton_eta,17,17,17,,"photon_pt, photon_eta, photon_phi, photon_e"
+alt-mc,deltaR_bb,17,17,17,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+alt-mc,deltaR_min_diphoton_bjet,17,17,17,,"photon_pt, photon_eta, photon_phi, photon_e, jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+alt-mc,deltaR_min_lepton_bjet,17,17,17,,"lep_pt, lep_eta, lep_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR lepton_pt, lepton_eta, lepton_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR el_pt, el_eta, el_phi, mu_pt, mu_eta, mu_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR electron_pt, electron_eta, electron_phi, muon_pt, muon_eta, muon_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+alt-mc,best_mjj,17,17,17,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_e OR jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_m"
+alt-mc,best_mbjj,17,17,17,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_e OR jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_m"
+alt-mc,lepton_met_mt,17,17,17,,"lep_pt, lep_phi, met, met_phi OR lep_pt, lep_phi, met_met, met_phi OR lep_pt, lep_phi, met_et, met_phi OR lepton_pt, lepton_phi, met, met_phi OR lepton_pt, lepton_phi, met_met, met_phi OR lepton_pt, lepton_phi, met_et, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met_met, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met_et, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met_met, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met_et, met_phi"
+alt-mc,sphericity,17,17,17,,"jet_pt, jet_eta, jet_phi"
+alt-mc,aplanarity,17,17,17,,"jet_pt, jet_eta, jet_phi"
+data,n_jets,16,16,16,,jet_pt
+data,n_bjets,16,16,16,,"jet_pt, jet_btag_quantile"
+data,n_leptons,16,16,16,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+data,ht_jets,16,16,16,,jet_pt
+data,met,16,16,16,,met OR met_met OR met_et
+data,ht_bjets,16,16,16,,"jet_pt, jet_btag_quantile"
+data,ht_bjets_fraction,16,16,16,,"jet_pt, jet_btag_quantile"
+data,jet1_pt,16,16,16,,jet_pt
+data,jet2_pt,16,16,16,,jet_pt
+data,bjet1_pt,16,16,16,,"jet_pt, jet_btag_quantile"
+data,bjet2_pt,16,16,16,,"jet_pt, jet_btag_quantile"
+data,lepton1_pt,16,16,16,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+data,lepton2_pt,16,16,16,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+data,photon1_pt_over_mgg,16,16,16,,"photon_pt, photon_eta, photon_phi, photon_e"
+data,photon2_pt_over_mgg,16,16,16,,"photon_pt, photon_eta, photon_phi, photon_e"
+data,diphoton_pt_over_mgg,16,16,16,,"photon_pt, photon_eta, photon_phi, photon_e"
+data,diphoton_eta,16,16,16,,"photon_pt, photon_eta, photon_phi, photon_e"
+data,deltaR_bb,16,16,16,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+data,deltaR_min_diphoton_bjet,16,16,16,,"photon_pt, photon_eta, photon_phi, photon_e, jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+data,deltaR_min_lepton_bjet,16,16,16,,"lep_pt, lep_eta, lep_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR lepton_pt, lepton_eta, lepton_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR el_pt, el_eta, el_phi, mu_pt, mu_eta, mu_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR electron_pt, electron_eta, electron_phi, muon_pt, muon_eta, muon_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+data,best_mjj,16,16,16,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_e OR jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_m"
+data,best_mbjj,16,16,16,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_e OR jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_m"
+data,lepton_met_mt,16,16,16,,"lep_pt, lep_phi, met, met_phi OR lep_pt, lep_phi, met_met, met_phi OR lep_pt, lep_phi, met_et, met_phi OR lepton_pt, lepton_phi, met, met_phi OR lepton_pt, lepton_phi, met_met, met_phi OR lepton_pt, lepton_phi, met_et, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met_met, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met_et, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met_met, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met_et, met_phi"
+data,sphericity,16,16,16,,"jet_pt, jet_eta, jet_phi"
+data,aplanarity,16,16,16,,"jet_pt, jet_eta, jet_phi"
+nominal-mc,n_jets,9,9,9,,jet_pt
+nominal-mc,n_bjets,9,9,9,,"jet_pt, jet_btag_quantile"
+nominal-mc,n_leptons,9,9,9,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+nominal-mc,ht_jets,9,9,9,,jet_pt
+nominal-mc,met,9,9,9,,met OR met_met OR met_et
+nominal-mc,ht_bjets,9,9,9,,"jet_pt, jet_btag_quantile"
+nominal-mc,ht_bjets_fraction,9,9,9,,"jet_pt, jet_btag_quantile"
+nominal-mc,jet1_pt,9,9,9,,jet_pt
+nominal-mc,jet2_pt,9,9,9,,jet_pt
+nominal-mc,bjet1_pt,9,9,9,,"jet_pt, jet_btag_quantile"
+nominal-mc,bjet2_pt,9,9,9,,"jet_pt, jet_btag_quantile"
+nominal-mc,lepton1_pt,9,9,9,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+nominal-mc,lepton2_pt,9,9,9,,"lep_pt OR lepton_pt OR el_pt, mu_pt OR electron_pt, muon_pt"
+nominal-mc,photon1_pt_over_mgg,9,9,9,,"photon_pt, photon_eta, photon_phi, photon_e"
+nominal-mc,photon2_pt_over_mgg,9,9,9,,"photon_pt, photon_eta, photon_phi, photon_e"
+nominal-mc,diphoton_pt_over_mgg,9,9,9,,"photon_pt, photon_eta, photon_phi, photon_e"
+nominal-mc,diphoton_eta,9,9,9,,"photon_pt, photon_eta, photon_phi, photon_e"
+nominal-mc,deltaR_bb,9,9,9,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+nominal-mc,deltaR_min_diphoton_bjet,9,9,9,,"photon_pt, photon_eta, photon_phi, photon_e, jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+nominal-mc,deltaR_min_lepton_bjet,9,9,9,,"lep_pt, lep_eta, lep_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR lepton_pt, lepton_eta, lepton_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR el_pt, el_eta, el_phi, mu_pt, mu_eta, mu_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile OR electron_pt, electron_eta, electron_phi, muon_pt, muon_eta, muon_phi, jet_pt, jet_eta, jet_phi, jet_btag_quantile"
+nominal-mc,best_mjj,9,9,9,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_e OR jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_m"
+nominal-mc,best_mbjj,9,9,9,,"jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_e OR jet_pt, jet_eta, jet_phi, jet_btag_quantile, jet_m"
+nominal-mc,lepton_met_mt,9,9,9,,"lep_pt, lep_phi, met, met_phi OR lep_pt, lep_phi, met_met, met_phi OR lep_pt, lep_phi, met_et, met_phi OR lepton_pt, lepton_phi, met, met_phi OR lepton_pt, lepton_phi, met_met, met_phi OR lepton_pt, lepton_phi, met_et, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met_met, met_phi OR el_pt, el_phi, mu_pt, mu_phi, met_et, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met_met, met_phi OR electron_pt, electron_phi, muon_pt, muon_phi, met_et, met_phi"
+nominal-mc,sphericity,9,9,9,,"jet_pt, jet_eta, jet_phi"
+nominal-mc,aplanarity,9,9,9,,"jet_pt, jet_eta, jet_phi"

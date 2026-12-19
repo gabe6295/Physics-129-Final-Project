@@ -1,0 +1,253 @@
+{
+  "blinded": true,
+  "peak_window_gev": [
+    120.0,
+    130.0
+  ],
+  "sidebands_gev": [
+    [
+      105.0,
+      120.0
+    ],
+    [
+      130.0,
+      160.0
+    ]
+  ],
+  "edges_gev": [
+    105.0,
+    110.0,
+    115.0,
+    120.0,
+    121.0,
+    122.0,
+    123.0,
+    124.0,
+    125.0,
+    126.0,
+    127.0,
+    128.0,
+    129.0,
+    130.0,
+    135.0,
+    140.0,
+    145.0,
+    150.0,
+    155.0,
+    160.0
+  ],
+  "subset": false,
+  "category_dir": "results/category_optimization",
+  "model": "C",
+  "score_threshold": 0.771308183670044,
+  "target_luminosity_fb_inverse": 36.1,
+  "ttH_split_scales": {
+    "test": {
+      "hadronic": 4.999022482893451,
+      "leptonic": 5.0
+    },
+    "validation": {
+      "hadronic": 4.999022482893451,
+      "leptonic": 5.0
+    }
+  },
+  "categories": {
+    "low": {
+      "tight_sideband_counts": [
+        467,
+        417
+      ],
+      "background_sidebands": 883.9884444149259,
+      "exponential_slope_per_gev": -0.02437664250764243,
+      "exponential_log_sideband_norm_and_scaled_slope": [
+        6.784443990623388,
+        -0.4875328501528486
+      ],
+      "exponential_parameter_covariance": [
+        [
+          0.0011312509979939755,
+          -7.552022870344985e-10
+        ],
+        [
+          -7.55202287041277e-10,
+          0.0015893696492984613
+        ]
+      ],
+      "exponential_sideband_deviance": 4.527023841752566,
+      "exponential_sideband_ndf": 7,
+      "exponential_peak_yield": 225.52262976937786,
+      "exponential_peak_fit_error": 7.648122497535772,
+      "power_law_index": -3.1386254268989786,
+      "power_law_sideband_deviance": 4.23550575099182,
+      "power_law_peak_yield": 219.82347947675228,
+      "exponential_peak_yield_with_zero_ttH_in_sideband": 225.52524803136288,
+      "peak_ttH": 1.7888885895742865,
+      "peak_other_higgs": 4.772588330094036,
+      "asimov_injected_ttH_yield": 1.798902838883006,
+      "asimov_recovered_ttH_yield": 1.7989034524344292,
+      "asimov_exponential_null_ttH_yield": 0.0,
+      "asimov_power_law_spurious_ttH_yield": -3.4811711702256614,
+      "higgs_shape_fits": {
+        "ttH_test": {
+          "mean_gev": 125.11847581428391,
+          "sigma_gev": 1.799700662488583,
+          "core_chi2": 3.9444478824292664,
+          "occupied_core_bins": 10,
+          "mc_entries": 437,
+          "signed_yield": 1.7989028388830062,
+          "sumw2": 0.02948558230416461,
+          "effective_mc_entries": 109.75029729306962,
+          "mc_sideband_yield": 0.016428141183933397,
+          "template_sideband_yield": 0.010014249308719364
+        },
+        "ttH_validation": {
+          "mean_gev": 124.8769842241859,
+          "sigma_gev": 1.3193682757797427,
+          "core_chi2": 15.714678609066945,
+          "occupied_core_bins": 10,
+          "mc_entries": 458,
+          "signed_yield": 1.7085419778748618,
+          "sumw2": 0.030902505452593477,
+          "effective_mc_entries": 94.4621042018313,
+          "mc_sideband_yield": 0.02464254802915128,
+          "template_sideband_yield": 0.00027493577614471964
+        },
+        "other_higgs": {
+          "mean_gev": 124.98262400546962,
+          "sigma_gev": 1.3741529952685496,
+          "core_chi2": 11.697337157323092,
+          "occupied_core_bins": 10,
+          "mc_entries": 5808,
+          "signed_yield": 4.77389842363357,
+          "sumw2": 0.0737898368262894,
+          "effective_mc_entries": 308.85155923060074,
+          "mc_sideband_yield": 0.044272410333549304,
+          "template_sideband_yield": 0.001310093539509506
+        }
+      },
+      "low_score_shape_comparison": [
+        {
+          "continuum": "exponential",
+          "sideband_deviance": 4.527023841752566,
+          "sideband_ndf": 7,
+          "approx_sideband_gof_pvalue": 0.7174607508914319,
+          "continuum_peak_yield": 225.52262976937786,
+          "continuum_peak_stat_error": 7.648122497535772,
+          "log_sideband_norm": 6.784443990623388,
+          "scaled_linear_parameter": -0.4875328501528486,
+          "scaled_quadratic_parameter": null
+        },
+        {
+          "continuum": "power_law",
+          "sideband_deviance": 4.23550575099182,
+          "sideband_ndf": 7,
+          "approx_sideband_gof_pvalue": 0.7522873357820912,
+          "continuum_peak_yield": 219.82347947675228,
+          "continuum_peak_stat_error": 7.409702866833414,
+          "log_sideband_norm": 6.784443714858473,
+          "scaled_linear_parameter": -0.5021800683038365,
+          "scaled_quadratic_parameter": null
+        },
+        {
+          "continuum": "exponential_quadratic",
+          "sideband_deviance": 4.1294581749253325,
+          "sideband_ndf": 6,
+          "approx_sideband_gof_pvalue": 0.6591621757261148,
+          "continuum_peak_yield": 219.52980152003693,
+          "continuum_peak_stat_error": 12.017969713487437,
+          "log_sideband_norm": 6.784443700118427,
+          "scaled_linear_parameter": -0.5076935482545136,
+          "scaled_quadratic_parameter": 0.04093703709178687
+        }
+      ],
+      "low_score_bias_table": "continuum_bias_tests.csv"
+    },
+    "high": {
+      "tight_sideband_counts": [
+        25,
+        26
+      ],
+      "background_sidebands": 50.99846331325796,
+      "exponential_slope_per_gev": -0.022715836633356693,
+      "exponential_log_sideband_norm_and_scaled_slope": [
+        3.9317955011577856,
+        -0.45431673266713385
+      ],
+      "exponential_parameter_covariance": [
+        [
+          0.019609041869808982,
+          3.015790945371738e-08
+        ],
+        [
+          3.015790945481007e-08,
+          0.027299929063202437
+        ]
+      ],
+      "exponential_sideband_deviance": 2.6240542172977417,
+      "exponential_sideband_ndf": 7,
+      "exponential_peak_yield": 12.958747637613238,
+      "exponential_peak_fit_error": 1.8365495146928172,
+      "power_law_index": -2.9129935731028307,
+      "power_law_sideband_deviance": 2.68539792318127,
+      "power_law_peak_yield": 12.651427011935358,
+      "exponential_peak_yield_with_zero_ttH_in_sideband": 12.959129100467353,
+      "peak_ttH": 4.163378514004126,
+      "peak_other_higgs": 0.5335419134709704,
+      "asimov_injected_ttH_yield": 4.164954135154855,
+      "asimov_recovered_ttH_yield": 4.1649545828447625,
+      "asimov_exponential_null_ttH_yield": 0.0,
+      "asimov_power_law_spurious_ttH_yield": -0.14291149352420257,
+      "higgs_shape_fits": {
+        "ttH_test": {
+          "mean_gev": 125.16706982415421,
+          "sigma_gev": 1.3968239918444594,
+          "core_chi2": 6.447068928054565,
+          "occupied_core_bins": 10,
+          "mc_entries": 1087,
+          "signed_yield": 4.164954135154855,
+          "sumw2": 0.07335527307450201,
+          "effective_mc_entries": 236.47710956410057,
+          "mc_sideband_yield": 0.057497232152582366,
+          "template_sideband_yield": 0.0015756211507290902
+        },
+        "ttH_validation": {
+          "mean_gev": 125.03256964662302,
+          "sigma_gev": 1.378105347375212,
+          "core_chi2": 4.53670357893431,
+          "occupied_core_bins": 10,
+          "mc_entries": 1066,
+          "signed_yield": 4.140294761251787,
+          "sumw2": 0.0719385086816081,
+          "effective_mc_entries": 238.28740717878614,
+          "mc_sideband_yield": 0.08214932571975879,
+          "template_sideband_yield": 0.0011864354295450532
+        },
+        "other_higgs": {
+          "mean_gev": 125.12959972164795,
+          "sigma_gev": 1.1281149462144378,
+          "core_chi2": 17.610583388608575,
+          "occupied_core_bins": 10,
+          "mc_entries": 3955,
+          "signed_yield": 0.5335475786260262,
+          "sumw2": 0.0061443460840772575,
+          "effective_mc_entries": 46.33088936761073,
+          "mc_sideband_yield": 0.023069522992442765,
+          "template_sideband_yield": 5.6651550575658785e-06
+        }
+      }
+    }
+  },
+  "sideband_fit_higgs_offsets": "Nominal other Higgs and SM ttH Gaussian tails",
+  "sm_template_normalization": "Signed full-range yield, with Gaussian shape fitted in the MC core",
+  "continuum_bias_scope": "Analytic continuum hypotheses fitted to sidebands; no empirical full-range template",
+  "bias_toys_per_truth_and_injection": 250,
+  "bias_toy_seed": 8208,
+  "bias_stat_error": "Local Poisson Fisher standard error of the signal yield after profiling continuum parameters",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}

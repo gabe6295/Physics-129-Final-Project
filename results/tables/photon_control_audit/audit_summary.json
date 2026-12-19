@@ -1,0 +1,20 @@
+{
+  "events_scanned": 36564144,
+  "btag_only_events": 880440,
+  "collision_sidebands_gev": [
+    [
+      105,
+      120
+    ],
+    [
+      130,
+      160
+    ]
+  ],
+  "tight_selection_event_keys": 1140,
+  "control_tight_overlap": 0,
+  "control_definition": "Veto two accepted photons passing both tight ID and tight isolation. Rank all accepted photons by pT and select the leading pair. Apply the same mass, photon pT/mass, jets, b-tag, and lepton cuts as the tight selection.",
+  "region_membership": "The three failure types are mutually exclusive. One-tight and loose-ID restrictions are overlapping subsets of any_failure.",
+  "trigger": "Diagnostic only",
+  "ks_distance": "Descriptive unweighted maximum separation between empirical CDFs of finite values. Blank if either sample has fewer than five defined values."
+}

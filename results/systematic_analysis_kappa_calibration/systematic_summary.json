@@ -1,0 +1,490 @@
+{
+  "blinded": true,
+  "inference": "expected only",
+  "model": "C",
+  "continuum_families": {
+    "low": "exponential_quadratic",
+    "high": "exponential"
+  },
+  "likelihood_dir": "results/likelihood_analysis",
+  "coupling_dir": "results/coupling_analysis",
+  "coupling_scan_max_grid_spacing": 0.05,
+  "nuisance_model": "Unit Gaussians, log-normal rate response, normalized ttH Gaussian shape morph, and additive spurious signal",
+  "theory_correlation": "Common BR, rate correlation across categories, common WH charge and common single-top Higgs priors; independent remaining inclusive rates",
+  "fit_scope": "SM Asimov profile intervals conditional on the available nuisance model and nominal continuum families",
+  "unresolved_before_unblinding": [
+    "Analysis-specific detector efficiency and migration variations for photons, jets, leptons and b-tags; trigger and pile-up calibration.",
+    "Validated generator, shower, PDF and scale effects on acceptance and category migration; the inclusive rate priors do not cover those effects.",
+    "A full-range continuum-only control or simulation with verified transfer for an empirical spurious-signal check.",
+    "Resonant-background mass-shape variations and coupling-dependent acceptances, especially for the single-top Higgs modes.",
+    "A more precise, nonnegative diphoton-width parameterization near the rounded-model cancellation, and validated parameter correlations."
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "mu_ttH": {
+    "statistical_only": {
+      "intervals": {
+        "68": [
+          0.22798482373778242,
+          1.933993304368287
+        ],
+        "95": [
+          0.0,
+          2.9918533919048342
+        ]
+      },
+      "expected_asymptotic_significance": 1.3401296053078322
+    },
+    "all_available": {
+      "intervals": {
+        "68": [
+          0.22618809772290704,
+          1.9618490185955997
+        ],
+        "95": [
+          0.0,
+          3.100732076741032
+        ]
+      },
+      "expected_asymptotic_significance": 1.337550480582696
+    }
+  },
+  "kappa_t": {
+    "statistical_only": {
+      "68": [
+        {
+          "lower": -0.7763475025573306,
+          "upper": -0.23765300617721075,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 0.4345566232709022,
+          "upper": 3.7882520154727586,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.687618774827167,
+          "upper": 6.5476298764476715,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": -0.9622657002603191,
+          "upper": 4.351231247835838,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "model_edge"
+        },
+        {
+          "lower": 5.220197323592733,
+          "upper": 6.889145356872728,
+          "lower_kind": "model_edge",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    },
+    "all_available": {
+      "68": [
+        {
+          "lower": -0.7797015670308383,
+          "upper": -0.23657253594412098,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 0.4329482338037257,
+          "upper": 3.7904531514794826,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.685951015947286,
+          "upper": 6.556677014177759,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": -0.9727775051655004,
+          "upper": 4.351231247835838,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "model_edge"
+        },
+        {
+          "lower": 5.220197323592733,
+          "upper": 6.91552893154778,
+          "lower_kind": "model_edge",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    }
+  },
+  "nuisance_count": 31,
+  "sm_joint_deviance_with_available_systematics": 1.1102230246251565e-16,
+  "poisson_coverage": null,
+  "kappa_t_calibration": {
+    "expected_profile_intervals": {
+      "68": [
+        {
+          "lower": -0.8022051692452089,
+          "upper": -0.21754975282703326,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 0.4608184901416869,
+          "upper": 3.7961554643424833,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.676898859863176,
+          "upper": 6.641193907081163,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        }
+      ],
+      "95": [
+        {
+          "lower": -0.9558405866919811,
+          "upper": 4.298410104185272,
+          "lower_kind": "likelihood_crossing",
+          "upper_kind": "likelihood_crossing"
+        },
+        {
+          "lower": 5.220197323592733,
+          "upper": 6.981176470655303,
+          "lower_kind": "model_edge",
+          "upper_kind": "likelihood_crossing"
+        }
+      ]
+    },
+    "calibration_toys_per_point": 240,
+    "validation_toys_per_point": 240,
+    "seed": 12911,
+    "validation": [
+      {
+        "kappa_t": -2.0,
+        "level": "68",
+        "cutoff_q": 1.2262028409412111,
+        "toys": 240,
+        "covered": 155,
+        "coverage": 0.6458333333333334,
+        "coverage_mc_95_lower": 0.5834633143794731,
+        "coverage_mc_95_upper": 0.7036084589709056,
+        "asymptotic_coverage": 0.5875,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": -1.2,
+        "level": "68",
+        "cutoff_q": 1.2730579893151024,
+        "toys": 240,
+        "covered": 163,
+        "coverage": 0.6791666666666667,
+        "coverage_mc_95_lower": 0.6176863093160275,
+        "coverage_mc_95_upper": 0.7350018693715806,
+        "asymptotic_coverage": 0.6083333333333333,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": -1.0,
+        "level": "68",
+        "cutoff_q": 1.1264133086983037,
+        "toys": 240,
+        "covered": 162,
+        "coverage": 0.675,
+        "coverage_mc_95_lower": 0.6133905629314186,
+        "coverage_mc_95_upper": 0.7310955650890357,
+        "asymptotic_coverage": 0.6458333333333334,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": -0.55,
+        "level": "68",
+        "cutoff_q": 1.22108910511119,
+        "toys": 240,
+        "covered": 155,
+        "coverage": 0.6458333333333334,
+        "coverage_mc_95_lower": 0.5834633143794731,
+        "coverage_mc_95_upper": 0.7036084589709056,
+        "asymptotic_coverage": 0.5875,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 0.0,
+        "level": "68",
+        "cutoff_q": 0.8042565468587171,
+        "toys": 240,
+        "covered": 165,
+        "coverage": 0.6875,
+        "coverage_mc_95_lower": 0.6262936162349089,
+        "coverage_mc_95_upper": 0.7427986637870065,
+        "asymptotic_coverage": 0.7916666666666666,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 0.7,
+        "level": "68",
+        "cutoff_q": 1.095396634562296,
+        "toys": 240,
+        "covered": 162,
+        "coverage": 0.675,
+        "coverage_mc_95_lower": 0.6133905629314186,
+        "coverage_mc_95_upper": 0.7310955650890357,
+        "asymptotic_coverage": 0.6458333333333334,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 1.0,
+        "level": "68",
+        "cutoff_q": 1.3220373434136548,
+        "toys": 240,
+        "covered": 184,
+        "coverage": 0.7666666666666667,
+        "coverage_mc_95_lower": 0.7092129217389284,
+        "coverage_mc_95_upper": 0.8157183209589068,
+        "asymptotic_coverage": 0.6875,
+        "nominal_in_mc_interval": false
+      },
+      {
+        "kappa_t": 2.8,
+        "level": "68",
+        "cutoff_q": 1.2082550954105076,
+        "toys": 240,
+        "covered": 155,
+        "coverage": 0.6458333333333334,
+        "coverage_mc_95_lower": 0.5834633143794731,
+        "coverage_mc_95_upper": 0.7036084589709056,
+        "asymptotic_coverage": 0.5791666666666667,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 3.95,
+        "level": "68",
+        "cutoff_q": 0.8166738196791774,
+        "toys": 240,
+        "covered": 159,
+        "coverage": 0.6625,
+        "coverage_mc_95_lower": 0.6005343342522622,
+        "coverage_mc_95_upper": 0.7193456417667312,
+        "asymptotic_coverage": 0.75,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 5.4,
+        "level": "68",
+        "cutoff_q": 0.6127696097267923,
+        "toys": 240,
+        "covered": 175,
+        "coverage": 0.7291666666666666,
+        "coverage_mc_95_lower": 0.6696622097821726,
+        "coverage_mc_95_upper": 0.7814505769112795,
+        "asymptotic_coverage": 0.8166666666666667,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 5.95,
+        "level": "68",
+        "cutoff_q": 1.121148962453718,
+        "toys": 240,
+        "covered": 153,
+        "coverage": 0.6375,
+        "coverage_mc_95_lower": 0.5749573115723355,
+        "coverage_mc_95_upper": 0.6957103604437357,
+        "asymptotic_coverage": 0.6041666666666666,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 6.75,
+        "level": "68",
+        "cutoff_q": 1.423940254424844,
+        "toys": 240,
+        "covered": 181,
+        "coverage": 0.7541666666666667,
+        "coverage_mc_95_lower": 0.6959703060101055,
+        "coverage_mc_95_upper": 0.8043547846862689,
+        "asymptotic_coverage": 0.6333333333333333,
+        "nominal_in_mc_interval": false
+      },
+      {
+        "kappa_t": 7.2,
+        "level": "68",
+        "cutoff_q": 1.2557811179864586,
+        "toys": 240,
+        "covered": 171,
+        "coverage": 0.7125,
+        "coverage_mc_95_lower": 0.6522462362116623,
+        "coverage_mc_95_upper": 0.7660583478131751,
+        "asymptotic_coverage": 0.6541666666666667,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": -2.0,
+        "level": "95",
+        "cutoff_q": 4.215165407163875,
+        "toys": 240,
+        "covered": 223,
+        "coverage": 0.9291666666666667,
+        "coverage_mc_95_lower": 0.8895031557540063,
+        "coverage_mc_95_upper": 0.9553080629628223,
+        "asymptotic_coverage": 0.9208333333333333,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": -1.2,
+        "level": "95",
+        "cutoff_q": 3.9736587135196366,
+        "toys": 240,
+        "covered": 231,
+        "coverage": 0.9625,
+        "coverage_mc_95_lower": 0.9302797673678065,
+        "coverage_mc_95_upper": 0.9801478566862516,
+        "asymptotic_coverage": 0.9625,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": -1.0,
+        "level": "95",
+        "cutoff_q": 3.5036493991445,
+        "toys": 240,
+        "covered": 222,
+        "coverage": 0.925,
+        "coverage_mc_95_lower": 0.8845739334081343,
+        "coverage_mc_95_upper": 0.9520352346415407,
+        "asymptotic_coverage": 0.9375,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": -0.55,
+        "level": "95",
+        "cutoff_q": 3.4805204721648866,
+        "toys": 240,
+        "covered": 223,
+        "coverage": 0.9291666666666667,
+        "coverage_mc_95_lower": 0.8895031557540063,
+        "coverage_mc_95_upper": 0.9553080629628223,
+        "asymptotic_coverage": 0.9458333333333333,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 0.0,
+        "level": "95",
+        "cutoff_q": 3.176270891429148,
+        "toys": 240,
+        "covered": 231,
+        "coverage": 0.9625,
+        "coverage_mc_95_lower": 0.9302797673678065,
+        "coverage_mc_95_upper": 0.9801478566862516,
+        "asymptotic_coverage": 0.9708333333333333,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 0.7,
+        "level": "95",
+        "cutoff_q": 3.233724265364582,
+        "toys": 240,
+        "covered": 230,
+        "coverage": 0.9583333333333334,
+        "coverage_mc_95_lower": 0.9250129960961526,
+        "coverage_mc_95_upper": 0.9772125772907518,
+        "asymptotic_coverage": 0.9791666666666666,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 1.0,
+        "level": "95",
+        "cutoff_q": 3.673341508878991,
+        "toys": 240,
+        "covered": 229,
+        "coverage": 0.9541666666666667,
+        "coverage_mc_95_lower": 0.9198060053174897,
+        "coverage_mc_95_upper": 0.9742175174022611,
+        "asymptotic_coverage": 0.9583333333333334,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 2.8,
+        "level": "95",
+        "cutoff_q": 4.263221845658064,
+        "toys": 240,
+        "covered": 224,
+        "coverage": 0.9333333333333333,
+        "coverage_mc_95_lower": 0.8944621699310613,
+        "coverage_mc_95_upper": 0.9585510994529209,
+        "asymptotic_coverage": 0.925,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 3.95,
+        "level": "95",
+        "cutoff_q": 2.9220839292422163,
+        "toys": 240,
+        "covered": 229,
+        "coverage": 0.9541666666666667,
+        "coverage_mc_95_lower": 0.9198060053174897,
+        "coverage_mc_95_upper": 0.9742175174022611,
+        "asymptotic_coverage": 0.975,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 5.4,
+        "level": "95",
+        "cutoff_q": 3.0331154801180604,
+        "toys": 240,
+        "covered": 232,
+        "coverage": 0.9666666666666667,
+        "coverage_mc_95_lower": 0.9356151389791187,
+        "coverage_mc_95_upper": 0.983014535742093,
+        "asymptotic_coverage": 0.9791666666666666,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 5.95,
+        "level": "95",
+        "cutoff_q": 3.772703952701399,
+        "toys": 240,
+        "covered": 222,
+        "coverage": 0.925,
+        "coverage_mc_95_lower": 0.8845739334081343,
+        "coverage_mc_95_upper": 0.9520352346415407,
+        "asymptotic_coverage": 0.925,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 6.75,
+        "level": "95",
+        "cutoff_q": 4.377116514666469,
+        "toys": 240,
+        "covered": 229,
+        "coverage": 0.9541666666666667,
+        "coverage_mc_95_lower": 0.9198060053174897,
+        "coverage_mc_95_upper": 0.9742175174022611,
+        "asymptotic_coverage": 0.9208333333333333,
+        "nominal_in_mc_interval": true
+      },
+      {
+        "kappa_t": 7.2,
+        "level": "95",
+        "cutoff_q": 4.41781028268892,
+        "toys": 240,
+        "covered": 238,
+        "coverage": 0.9916666666666667,
+        "coverage_mc_95_lower": 0.9701302620111081,
+        "coverage_mc_95_upper": 0.9977117167130258,
+        "asymptotic_coverage": 0.9833333333333333,
+        "nominal_in_mc_interval": false
+      }
+    ],
+    "coverage_scope": "Pointwise at nominal nuisance truth.",
+    "threshold_method": "Empirical order statistic ceil((n+1)*level), interpolated separately within each physical segment. Independent validation at knots and interior points."
+  }
+}

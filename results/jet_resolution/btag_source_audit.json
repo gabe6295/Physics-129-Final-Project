@@ -1,0 +1,21 @@
+{
+  "blinded": true,
+  "recommended_nominal_branch": "ScaleFactor_BTAG",
+  "nominal_selected_mc_events": 17382,
+  "all_stored_jets_used_in_each_selected_event": true,
+  "events_where_factors_differ": 207,
+  "selection": "DL1dv01 continuous quantile >= 4 for 70%",
+  "btag_definition": "Product of DL1dv01 Continuous per-jet factors over the stored jets",
+  "ftag_definition": "Same-named Continuous calibration decoration taken from EventInfo",
+  "cautions": "Use one factor only. Neither is a separately stored fixed-cut calibration or a varied JER scale factor.",
+  "ntuple_writer": {
+    "JetInfo.cxx": {
+      "url": "https://gitlab.cern.ch/atlas-outreach-data-tools/physlitetoopendata/-/blob/2025beta/Root/JetInfo.cxx",
+      "sha256": "01325c175a93676dea65f7946dba486bcc1e84c6f7168e694bc3362c05f3a5b5"
+    },
+    "PhysLiteToOpenData.cxx": {
+      "url": "https://gitlab.cern.ch/atlas-outreach-data-tools/physlitetoopendata/-/blob/2025beta/Root/PhysLiteToOpenData.cxx",
+      "sha256": "29d56a2ffe708b3b2578b88ba265763791bf3ab418c46c2c4a3e81c4449797d9"
+    }
+  }
+}

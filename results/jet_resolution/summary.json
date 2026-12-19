@@ -1,0 +1,10 @@
+{
+  "blinded": true,
+  "collision_events_read": 0,
+  "score_threshold": 0.771308183670044,
+  "nominal_mc_entries": 396797,
+  "saved_mc_scores_checked": 12811,
+  "jet_energy": "Rescaled by shifted pT / nominal pT at fixed eta and phi.",
+  "met": "Nominal in the primary replay. The skim does not supply matching varied MET.",
+  "weights": "Signed weight_base; the separate b-tag comparison does not apply either branch."
+}

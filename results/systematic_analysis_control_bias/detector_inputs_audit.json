@@ -1,0 +1,557 @@
+{
+  "blinded": true,
+  "source": "2025 GamGam nominal MC ROOT inventory and arrays",
+  "inspection_scope": "No detector weights or variations applied.",
+  "detector_branch_candidates": [
+    "ScaleFactor_BTAG",
+    "ScaleFactor_DiTauTRIGGER",
+    "ScaleFactor_ELE",
+    "ScaleFactor_ElTRIGGER",
+    "ScaleFactor_FTAG",
+    "ScaleFactor_JVT",
+    "ScaleFactor_LepTRIGGER",
+    "ScaleFactor_MLTRIGGER",
+    "ScaleFactor_MUON",
+    "ScaleFactor_MuTRIGGER",
+    "ScaleFactor_PHOTON",
+    "ScaleFactor_PILEUP",
+    "ScaleFactor_TAU",
+    "ScaleFactor_TauTRIGGER",
+    "jet_pt_jer1",
+    "jet_pt_jer2"
+  ],
+  "nominal": [
+    {
+      "mode": "ggH",
+      "dsid": "343981",
+      "events": 94082,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 94082,
+          "total_jets": 80345,
+          "changed_jets": 80345,
+          "fractional_shift_p10_p50_p90": [
+            -0.04962888956069946,
+            -5.753341974923387e-05,
+            0.049255361407995246
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 94082,
+          "total_jets": 80345,
+          "changed_jets": 80345,
+          "fractional_shift_p10_p50_p90": [
+            -0.07036642730236053,
+            -7.574177288915962e-05,
+            0.06942742615938188
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 51270,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 51204,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 93844,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 14,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 32301,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 94082,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "ggZH",
+      "dsid": "345061",
+      "events": 21273,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 21273,
+          "total_jets": 40442,
+          "changed_jets": 40441,
+          "fractional_shift_p10_p50_p90": [
+            -0.042704446241259575,
+            -7.675249071326107e-05,
+            0.04235330224037171
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 21273,
+          "total_jets": 40442,
+          "changed_jets": 40441,
+          "fractional_shift_p10_p50_p90": [
+            -0.058317062631249424,
+            -0.0001056062501447741,
+            0.057775836437940604
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 17791,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 17757,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 21235,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 826,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 12989,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 21273,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "W-H",
+      "dsid": "345317",
+      "events": 96970,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 96970,
+          "total_jets": 139627,
+          "changed_jets": 139627,
+          "fractional_shift_p10_p50_p90": [
+            -0.04607596918940544,
+            -4.22562807216309e-05,
+            0.046475221216678624
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 96970,
+          "total_jets": 139627,
+          "changed_jets": 139627,
+          "fractional_shift_p10_p50_p90": [
+            -0.06370069235563278,
+            -5.5768607126083225e-05,
+            0.06416786313056948
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 72219,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 72112,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 96664,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 9063,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 55413,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 96970,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "W+H",
+      "dsid": "345318",
+      "events": 47871,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 47871,
+          "total_jets": 68678,
+          "changed_jets": 68678,
+          "fractional_shift_p10_p50_p90": [
+            -0.046319778263568874,
+            0.00014725908113177866,
+            0.04627634212374688
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 47871,
+          "total_jets": 68678,
+          "changed_jets": 68678,
+          "fractional_shift_p10_p50_p90": [
+            -0.06392302066087723,
+            0.00020139718981226906,
+            0.06419917941093445
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 35468,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 35390,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 47702,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 4638,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 27087,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 47871,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "ZH",
+      "dsid": "345319",
+      "events": 33926,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 33926,
+          "total_jets": 51024,
+          "changed_jets": 51024,
+          "fractional_shift_p10_p50_p90": [
+            -0.04556200876832008,
+            -6.045759619155433e-05,
+            0.045853805541992185
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 33926,
+          "total_jets": 51024,
+          "changed_jets": 51024,
+          "fractional_shift_p10_p50_p90": [
+            -0.06265659630298615,
+            -8.145033280015923e-05,
+            0.06333502754569056
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 25571,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 25533,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 33805,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 1157,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 19524,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 33926,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "tHjb",
+      "dsid": "346188",
+      "events": 17858,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 17858,
+          "total_jets": 47915,
+          "changed_jets": 47915,
+          "fractional_shift_p10_p50_p90": [
+            -0.043877824395895,
+            7.065739919198677e-05,
+            0.04352615922689437
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 17858,
+          "total_jets": 47915,
+          "changed_jets": 47915,
+          "fractional_shift_p10_p50_p90": [
+            -0.06041613146662712,
+            8.911483018891886e-05,
+            0.059929921478033055
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 16879,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 16850,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 17782,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 1782,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 14399,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 17858,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "ttH",
+      "dsid": "346189",
+      "events": 29592,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 29592,
+          "total_jets": 110017,
+          "changed_jets": 110017,
+          "fractional_shift_p10_p50_p90": [
+            -0.04166566804051399,
+            -0.0001363663759548217,
+            0.04165755212306976
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 29592,
+          "total_jets": 110017,
+          "changed_jets": 110017,
+          "fractional_shift_p10_p50_p90": [
+            -0.056001463532447816,
+            -0.0001756856363499537,
+            0.05594524517655373
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 28855,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 28837,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 29297,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 5190,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 25878,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 29592,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "VBF",
+      "dsid": "346214",
+      "events": 38403,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 38403,
+          "total_jets": 36866,
+          "changed_jets": 36866,
+          "fractional_shift_p10_p50_p90": [
+            -0.04432231932878494,
+            0.00026917163631878793,
+            0.043830499053001404
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 38403,
+          "total_jets": 36866,
+          "changed_jets": 36866,
+          "fractional_shift_p10_p50_p90": [
+            -0.061956023797392845,
+            0.00035704101901501417,
+            0.061621496453881264
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 24628,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 24443,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 38337,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 14,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 12594,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 38403,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "mode": "tWH",
+      "dsid": "346486",
+      "events": 16822,
+      "jet_variations": {
+        "jet_pt_jer1": {
+          "aligned_events": 16822,
+          "total_jets": 53640,
+          "changed_jets": 53640,
+          "fractional_shift_p10_p50_p90": [
+            -0.04173738770186901,
+            -3.9133194150053896e-05,
+            0.04209761321544647
+          ]
+        },
+        "jet_pt_jer2": {
+          "aligned_events": 16822,
+          "total_jets": 53640,
+          "changed_jets": 53640,
+          "fractional_shift_p10_p50_p90": [
+            -0.05629853792488575,
+            -4.8446652726852335e-05,
+            0.05695852115750312
+          ]
+        }
+      },
+      "nominal_scale_factors": {
+        "ScaleFactor_BTAG": {
+          "nonunity": 16175,
+          "nonfinite": 0
+        },
+        "ScaleFactor_FTAG": {
+          "nonunity": 16149,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PHOTON": {
+          "nonunity": 16679,
+          "nonfinite": 0
+        },
+        "ScaleFactor_ELE": {
+          "nonunity": 0,
+          "nonfinite": 0
+        },
+        "ScaleFactor_MUON": {
+          "nonunity": 3127,
+          "nonfinite": 0
+        },
+        "ScaleFactor_JVT": {
+          "nonunity": 14005,
+          "nonfinite": 0
+        },
+        "ScaleFactor_PILEUP": {
+          "nonunity": 16822,
+          "nonfinite": 0
+        }
+      }
+    }
+  ],
+  "alternative_MC_filenames": [
+    "ODEO_FEB2025_v0_GamGam_mc_345944.aMcAtNloPy8EG_A14NNPDF23LO_ppx0yy_FxFx_Np012_SM.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346525.PowhegPythia8EvtGen_A14NNPDF23_NNPDF30ME_ttH125_gamgam.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346526.PowhegHerwig7EvtGen_H7UE_NNPDF30ME_ttH125_gamgam.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346601.aMcAtNloHerwig7EvtGen_MEN30NLO_ttH125_gamgam.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346602.aMcAtNloHerwig7EvtGen_MEN30NLO_tHjb125_gamgam.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346797.PhH7EG_H7UE_NNLOPS_nnlo_30_ggH125_gamgam.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346878.PhH7EG_H7UE_NNPDF30_VBF125_gammagamma.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346879.PhH7EG_H7UE_NNPDF30_ZH125J_Zincl_MINLO_gammagamma.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346880.PhH7EG_H7UE_NNPDF30_WmH125J_Wincl_MINLO_gammagamma.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346881.PhH7EG_H7UE_NNPDF30_WpH125J_Wincl_MINLO_gammagamma.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_346882.PhH7EG_H7UE_NNPDF30_ggZH125_gammagamma.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_500553.aMCPy8EG_ZH_FxFx_Hyy.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_500554.aMCPy8EG_WH_FxFx_Hyy.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_500555.aMCPy8EG_ggZH_Hyy.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_506811.aMCH7EG_VBF_HC_Hyy.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_506813.aMCPy8EG_ZH_had_FxFx_Hyy.GamGam.root",
+    "ODEO_FEB2025_v0_GamGam_mc_506814.aMCPy8EG_ggZH_Zhad_Hyy.GamGam.root"
+  ]
+}

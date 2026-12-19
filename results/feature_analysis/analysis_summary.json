@@ -1,0 +1,154 @@
+{
+  "input_dir": "data/processed/features",
+  "subset": false,
+  "rows_analyzed": 18522,
+  "files": [
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_343981.PowhegPythia8EvtGen_NNLOPS_nnlo_30_ggH125_gamgam.GamGam.parquet",
+      "rows_analyzed": 195
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_345061.PowhegPythia8EvtGen_NNPDF3_AZNLO_ggZH125_HgamgamZinc.GamGam.parquet",
+      "rows_analyzed": 776
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_345317.PowhegPythia8EvtGen_NNPDF30_AZNLO_WmH125J_Hyy_Wincl_MINLO.GamGam.parquet",
+      "rows_analyzed": 517
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_345318.PowhegPythia8EvtGen_NNPDF30_AZNLO_WpH125J_Hyy_Wincl_MINLO.GamGam.parquet",
+      "rows_analyzed": 225
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_345319.PowhegPythia8EvtGen_NNPDF30_AZNLO_ZH125J_Hyy_Zincl_MINLO.GamGam.parquet",
+      "rows_analyzed": 699
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_346188.aMcAtNloPythia8EvtGen_tHjb125_4fl_gamgam.GamGam.parquet",
+      "rows_analyzed": 3710
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_346189.aMcAtNloPythia8EvtGen_ttH_gamgam.GamGam.parquet",
+      "rows_analyzed": 7619
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_346214.PowhegPy8EG_NNPDF30_AZNLOCTEQ6L1_VBFH125_gamgam.GamGam.parquet",
+      "rows_analyzed": 66
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_mc_346486.aMcAtNloPythia8EvtGen_tWH125_yy.GamGam.parquet",
+      "rows_analyzed": 3575
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodD.GamGam.parquet",
+      "rows_analyzed": 2
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodE.GamGam.parquet",
+      "rows_analyzed": 9
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodF.GamGam.parquet",
+      "rows_analyzed": 7
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodG.GamGam.parquet",
+      "rows_analyzed": 24
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodH.GamGam.parquet",
+      "rows_analyzed": 13
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodJ.GamGam.parquet",
+      "rows_analyzed": 49
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodA.GamGam.parquet",
+      "rows_analyzed": 23
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodB.GamGam.parquet",
+      "rows_analyzed": 58
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodC.GamGam.parquet",
+      "rows_analyzed": 64
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodD.GamGam.parquet",
+      "rows_analyzed": 147
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodE.GamGam.parquet",
+      "rows_analyzed": 49
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodF.GamGam.parquet",
+      "rows_analyzed": 89
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodG.GamGam.parquet",
+      "rows_analyzed": 144
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodI.GamGam.parquet",
+      "rows_analyzed": 183
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodK.GamGam.parquet",
+      "rows_analyzed": 78
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodL.GamGam.parquet",
+      "rows_analyzed": 201
+    }
+  ],
+  "target_luminosity_fb_inverse": 36.1,
+  "feature_columns": [
+    "n_jets",
+    "n_bjets",
+    "n_leptons",
+    "ht_jets",
+    "met",
+    "ht_bjets",
+    "ht_bjets_fraction",
+    "jet1_pt",
+    "jet2_pt",
+    "bjet1_pt",
+    "bjet2_pt",
+    "lepton1_pt",
+    "lepton2_pt",
+    "photon1_pt_over_mgg",
+    "photon2_pt_over_mgg",
+    "diphoton_pt_over_mgg",
+    "diphoton_eta",
+    "deltaR_bb",
+    "deltaR_min_diphoton_bjet",
+    "deltaR_min_lepton_bjet",
+    "best_mjj",
+    "best_mbjj",
+    "lepton_met_mt",
+    "sphericity",
+    "aplanarity"
+  ],
+  "continuous_feature_bins": 20,
+  "mass_range_gev": [
+    105.0,
+    160.0
+  ],
+  "collision_excluded_mass_interval_gev": [
+    120.0,
+    130.0
+  ],
+  "collision_interval_convention": "Exclude lower edge inclusive, upper edge exclusive",
+  "mass_profile_errorbars": "Unweighted 16th to 84th percentiles",
+  "histogram_weights": "Signed base weights, errors sqrt(sumw2)",
+  "correlations": "Unweighted Pearson with pairwise finite rows",
+  "minimum_entries_for_correlation_or_profile": 5,
+  "software": {
+    "numpy": "2.5.1",
+    "matplotlib": "3.11.0",
+    "pyarrow": "26.0.1"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "blinded": true,
+  "scope": "Expected signal-strength stress test using the frozen SM Asimov data.",
+  "definition": "Each category control scale is hypot(signed proxy bias, its toy counting spread). These are sensitivity scenarios and do not estimate a nuisance prior.",
+  "categories": [
+    "low",
+    "high"
+  ],
+  "variants": {
+    "analytic_baseline": {
+      "bias_width_events": [
+        0.1652514642620006,
+        0.14291149352420257
+      ],
+      "expected_significance": 1.337550480582696,
+      "mu_intervals": {
+        "68": [
+          0.22618809772290704,
+          1.9618490185955997
+        ],
+        "95": [
+          0.0,
+          3.100732076741032
+        ]
+      }
+    },
+    "one_tight_control_stress": {
+      "bias_width_events": [
+        13.679651956649574,
+        1.7244180452996782
+      ],
+      "expected_significance": 1.1401528872055222,
+      "mu_intervals": {
+        "68": [
+          0.11465606623690082,
+          2.044876313139364
+        ],
+        "95": [
+          0.0,
+          3.2491285655865427
+        ]
+      }
+    },
+    "zero_tight_control_stress": {
+      "bias_width_events": [
+        3.097496069224871,
+        1.025377959637799
+      ],
+      "expected_significance": 1.2554651717246517,
+      "mu_intervals": {
+        "68": [
+          0.18577077351087076,
+          1.9902932366073955
+        ],
+        "95": [
+          0.0,
+          3.150286853075168
+        ]
+      }
+    }
+  }
+}

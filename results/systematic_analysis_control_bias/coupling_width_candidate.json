@@ -1,0 +1,79 @@
+{
+  "blinded": true,
+  "adopted_model": false,
+  "source": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/203751697/ATLAS2023MeasurementProperties.pdf#page=61",
+  "scope": "Candidate decay widths with current production and acceptance, analyzed using nominal control bias and asymptotic thresholds.",
+  "partial_width_coefficients_before_sm_normalization": {
+    "gammagamma": [
+      1.606,
+      -0.678,
+      0.072
+    ],
+    "gg": [
+      0.012,
+      -0.123,
+      1.111
+    ],
+    "Zgamma": [
+      1.121,
+      -0.125,
+      0.004
+    ]
+  },
+  "total_width_fractions": {
+    "gammagamma": 0.0023,
+    "gg": 0.082,
+    "Zgamma": 0.0015
+  },
+  "scan": [
+    [
+      -10.0,
+      10.0,
+      true
+    ]
+  ],
+  "width_minima": {
+    "gammagamma": {
+      "kappa_t": 4.708333333333334,
+      "width_ratio": 0.009874999999999856
+    },
+    "gg": {
+      "kappa_t": 0.05535553555355536,
+      "width_ratio": 0.008595634563456345
+    },
+    "Zgamma": {
+      "kappa_t": 10.0,
+      "width_ratio": 0.27100000000000013
+    }
+  },
+  "kappa_t_expected_asymptotic_intervals": {
+    "68": [
+      {
+        "lower": -0.8059894224856695,
+        "upper": -0.13711651913455145,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "likelihood_crossing"
+      },
+      {
+        "lower": 0.30295846960864836,
+        "upper": 4.102970926257227,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "likelihood_crossing"
+      },
+      {
+        "lower": 5.249119228207814,
+        "upper": 6.388447944639818,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "likelihood_crossing"
+      }
+    ],
+    "95": [
+      {
+        "lower": -1.0099204662346295,
+        "upper": 6.77694644101559,
+        "lower_kind": "likelihood_crossing",
+        "upper_kind": "likelihood_crossing"
+      }
+    ]
+  }
+}

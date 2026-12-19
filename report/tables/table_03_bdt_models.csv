@@ -1,0 +1,5 @@
+Model,Features,Validation AUC,Validation log loss,Test AUC
+A,17,0.9240,0.3519,--
+B,20,0.9272,0.3445,--
+C,25,0.9347,0.3262,0.9382
+C without mass ratios,22,0.9227,0.3548,--

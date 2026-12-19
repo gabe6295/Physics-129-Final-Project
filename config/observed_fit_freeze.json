@@ -1,0 +1,92 @@
+{
+  "model": "C",
+  "btag_working_point_percent": 70,
+  "btag_min_quantile": 4,
+  "bdt_threshold": 0.771308183670044,
+  "mass_edges_gev": [
+    105.0,
+    110.0,
+    115.0,
+    120.0,
+    121.0,
+    122.0,
+    123.0,
+    124.0,
+    125.0,
+    126.0,
+    127.0,
+    128.0,
+    129.0,
+    130.0,
+    135.0,
+    140.0,
+    145.0,
+    150.0,
+    155.0,
+    160.0
+  ],
+  "peak_window_gev": [
+    120.0,
+    130.0
+  ],
+  "sidebands_gev": [
+    [
+      105.0,
+      120.0
+    ],
+    [
+      130.0,
+      160.0
+    ]
+  ],
+  "continuum_families": {
+    "low": "exponential_quadratic",
+    "high": "exponential"
+  },
+  "bias_events": {
+    "low": 14.0,
+    "high": 1.75
+  },
+  "nuisance_count": 33,
+  "kappa_scan": [
+    -10.0,
+    10.0
+  ],
+  "profile_step": 0.05,
+  "mu_cutoffs": {
+    "68": 1.0,
+    "95": 3.8414588206941254
+  },
+  "kappa_intervals": "Interpolate frozen toy thresholds within physical segments.",
+  "mu_discovery_significance": "One-sided asymptotic sqrt(q0).",
+  "limitations": [
+    "Fixed single-top Higgs acceptance as a function of kappa_t.",
+    "Prior validation found undercoverage at -0.55 and 0.7 for 68%, and 6.75 for 95%.",
+    "Jet resolution changes category yields with nominal MET and diphoton shapes."
+  ],
+  "real_input_gate": "Separate explicit authorization and a collision-spectrum builder are required.",
+  "files": {
+    "results/category_optimization/category_summary.json": "cba452f817e6471802ecb68cbae969d438f935d401e3f1b9e71716d75a3730ed",
+    "models/bdt_training/training_summary.json": "83de53a22d91d18707e1250ac3f92488097f219c195018c2c7df550eba11a3ff",
+    "models/bdt_training/bdt_C.ubj": "719f99f79f75c1cd826cf8dba942f45833ba05ed554872b66fb5bff415326257",
+    "results/blinded_detector_fit/summary.json": "0cb591bf17ded1062b7e770a5fb3347a7abc5b05b4c5ef37a7624ed823a5232f",
+    "results/blinded_detector_fit/jer_responses.csv": "4ea22f155144381200d306d3fee9a1ea453a90372f25b3b96d0b48dbdd3ee029",
+    "results/blinded_detector_coupling/coupling_summary.json": "6a83ae851891828a325071a675e494bed44baa0182a9abf75d9875326d6312c2",
+    "results/blinded_detector_coupling/kappa_calibrated_thresholds.csv": "dcc2c805fd1ca390245e7d960a5f5b8e275859e5a608924425f3a1f32780ea68",
+    "results/blinded_detector_coupling/kappa_calibrated_coverage.csv": "2e0f980fffe8f0b6a33d5b3b662eaf1468eb06e55c067f86cb83f38e8b2fbeb7",
+    "results/blinded_detector_fit/mass_model/mass_model_summary.json": "3169aeb1c0981813949359eef2d4583b4ad79620761c89d573909a8b7636beba",
+    "results/blinded_detector_fit/mass_model/mass_model_bins.csv": "d05de0e26dd962c138d473504617882e3afaabcde19649518aeab48e84503622",
+    "results/blinded_detector_fit/mass_model/higgs_templates.csv": "0dab08c0e6eaecfcd3ca6307616a1a4592306928a660d81b468de21634275e69",
+    "scripts/event_selection_common.py": "9627f2823e3cd2c5cb8bdc9352248dbf33c3bac387c3c805aedaa8066dc70af1",
+    "scripts/03_event_selection.py": "d8db093c8f4a59ec835712e3e34e439b4776e2934e53e7dcc3281cb1793081cb",
+    "scripts/04_feature_engineering.py": "9b906967a5120a6a0e2011304a1279eac63ad275c871c3fbd915add8fb5e0cd4",
+    "scripts/mass_model_common.py": "96f7ca14a4b3d61f72eb6692dde2235e41973adb0b47f963582d81411ded61ba",
+    "scripts/09_likelihood_analysis.py": "65a02886ebd7da4cebe9807f8646080ca5259fd89fd00889809c492024fe0c29",
+    "scripts/10_coupling_analysis.py": "df7b8574147ef84580013f77257a3ec05fe3e5558080b8a8a8e7d61bb653de91",
+    "scripts/11_systematic_analysis.py": "e9eda008168766a76bd85bae024e6d4588050e76135e2b21829729730c2cd182",
+    "scripts/11b_jet_resolution.py": "f90d80ce824fd68856ea90545cc8ee926c04ac13381ae0464f73f5678217a4b8",
+    "scripts/11c_detector_fit.py": "f8aa81df94de63a6c20ca709f8b891144056ad1b2b7323ae84adf0bf7e74a5a7",
+    "scripts/11d_detector_coupling.py": "48a7f4a92b50b19acafba1eb042c50b1712c916b6c967d1e1d909f35705192a0",
+    "scripts/12_observed_fits.py": "644902b01b019b8177b391439a14b833bfc1238d50544a70fb47a1afdde1bc09"
+  }
+}

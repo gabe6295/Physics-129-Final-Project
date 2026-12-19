@@ -1,0 +1,209 @@
+{
+  "input_dir": "data/processed/events",
+  "tight_reference_dir": "data/processed/selected_events",
+  "subset": false,
+  "filename_matches": [],
+  "max_entries_per_file": null,
+  "target_luminosity_fb_inverse": 36.1,
+  "btag_working_point_percent": 70,
+  "btag_min_quantile": 4,
+  "selection": {
+    "region": "continuum_control",
+    "photons": "Rank accepted photons by pT. Require exactly one tight-isolated photon and two loose-ID photons in the leading pair. Veto two tight-isolated photons anywhere in the accepted collection.",
+    "mass_sidebands_gev": [
+      [
+        105,
+        120.0
+      ],
+      [
+        130.0,
+        160
+      ]
+    ],
+    "excluded_mass_interval_gev": "[120, 130)",
+    "trigP": "Diagnostic only",
+    "shared_cuts": "Same diphoton kinematics and top preselection as script 03"
+  },
+  "entries_read": 36564144,
+  "entries_selected": 6539,
+  "tight_event_keys_checked": 1140,
+  "control_tight_overlap": 0,
+  "files": [
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodD.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data15_periodD.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data15_periodD",
+      "entries_available": 63195,
+      "entries_read": 63195,
+      "entries_selected": 10
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodE.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data15_periodE.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data15_periodE",
+      "entries_available": 529228,
+      "entries_read": 529228,
+      "entries_selected": 73
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodF.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data15_periodF.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data15_periodF",
+      "entries_available": 352365,
+      "entries_read": 352365,
+      "entries_selected": 60
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodG.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data15_periodG.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data15_periodG",
+      "entries_available": 826534,
+      "entries_read": 826534,
+      "entries_selected": 115
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodH.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data15_periodH.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data15_periodH",
+      "entries_available": 279169,
+      "entries_read": 279169,
+      "entries_selected": 50
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data15_periodJ.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data15_periodJ.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data15_periodJ",
+      "entries_available": 1527804,
+      "entries_read": 1527804,
+      "entries_selected": 243
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodA.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodA.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodA",
+      "entries_available": 611028,
+      "entries_read": 611028,
+      "entries_selected": 107
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodB.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodB.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodB",
+      "entries_available": 1892618,
+      "entries_read": 1892618,
+      "entries_selected": 357
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodC.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodC.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodC",
+      "entries_available": 2368135,
+      "entries_read": 2368135,
+      "entries_selected": 385
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodD.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodD.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodD",
+      "entries_available": 4723215,
+      "entries_read": 4723215,
+      "entries_selected": 832
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodE.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodE.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodE",
+      "entries_available": 1527637,
+      "entries_read": 1527637,
+      "entries_selected": 283
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodF.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodF.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodF",
+      "entries_available": 3482240,
+      "entries_read": 3482240,
+      "entries_selected": 657
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodG.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodG.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodG",
+      "entries_available": 3914396,
+      "entries_read": 3914396,
+      "entries_selected": 745
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodI.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodI.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodI",
+      "entries_available": 5939117,
+      "entries_read": 5939117,
+      "entries_selected": 1088
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodK.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodK.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodK",
+      "entries_available": 2244215,
+      "entries_read": 2244215,
+      "entries_selected": 440
+    },
+    {
+      "output": "ODEO_FEB2025_v0_GamGam_data16_periodL.GamGam.parquet",
+      "source_file": "data/raw/collision/ODEO_FEB2025_v0_GamGam_data16_periodL.GamGam.root",
+      "sample_group": "data",
+      "process": "continuum_control",
+      "dsid": "",
+      "period": "data16_periodL",
+      "entries_available": 6283248,
+      "entries_read": 6283248,
+      "entries_selected": 1094
+    }
+  ]
+}

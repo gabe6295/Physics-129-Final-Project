@@ -1,0 +1,15 @@
+sample_group,process,stage,entries,sumw,sumw2,trigP_true_entries,trigP_true_sumw
+data,continuum_double_fail,input,36564144,36564144.0,36564144.0,1717368,1717368.0
+data,continuum_double_fail,stored_btag,880440,880440.0,880440.0,72871,72871.0
+data,continuum_double_fail,zero_tight_both_loose_id,553057,553057.0,553057.0,44705,44705.0
+data,continuum_double_fail,diphoton_mass_window,109351,109351.0,109351.0,5141,5141.0
+data,continuum_double_fail,photon_pt_over_mass,65862,65862.0,65862.0,1864,1864.0
+data,continuum_double_fail,at_least_one_bjet,65862,65862.0,65862.0,1864,1864.0
+data,continuum_double_fail,hadronic,24763,24763.0,24763.0,1047,1047.0
+data,continuum_double_fail,leptonic,162,162.0,162.0,15,15.0
+data,continuum_double_fail,top_preselection,24925,24925.0,24925.0,1062,1062.0
+data,continuum_double_fail,lower_sideband,11117,11117.0,11117.0,331,331.0
+data,continuum_double_fail,upper_sideband,8832,8832.0,8832.0,546,546.0
+data,continuum_double_fail,hadronic_sidebands,19814,19814.0,19814.0,863,863.0
+data,continuum_double_fail,leptonic_sidebands,135,135.0,135.0,14,14.0
+data,continuum_double_fail,control_sidebands,19949,19949.0,19949.0,877,877.0

@@ -1,0 +1,13 @@
+model,region,channel,entries,score_mass_spearman,binned_shape_pvalue,minimum_count_in_category_and_sideband,meets_minimum_tight_counts
+C,tight_sideband,inclusive,935,0.036834828269517776,0.9556044395560443,25,True
+C,tight_sideband,hadronic,918,0.03860492882941191,0.7805219478052194,19,
+C,tight_sideband,leptonic,17,0.08088235294117649,0.8112188781121887,2,
+C,control_test,inclusive,1309,0.0920210573836013,0.22037796220377961,29,
+C,control_test,hadronic,1288,0.09374686657379679,0.16868313168683133,23,
+C,control_test,leptonic,21,0.0961038961038961,0.935006499350065,2,
+C_no_mass_ratios,tight_sideband,inclusive,935,0.052451986020445526,0.9795020497950205,28,True
+C_no_mass_ratios,tight_sideband,hadronic,918,0.05491348427555712,0.8688131186881312,19,
+C_no_mass_ratios,tight_sideband,leptonic,17,0.18627450980392157,1.0,0,
+C_no_mass_ratios,control_test,inclusive,1309,0.09706811399218596,0.36796320367963203,31,
+C_no_mass_ratios,control_test,hadronic,1288,0.0994971568048102,0.3264673532646735,25,
+C_no_mass_ratios,control_test,leptonic,21,-0.029870129870129873,0.42215778422157785,1,

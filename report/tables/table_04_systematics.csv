@@ -1,0 +1,15 @@
+Source,Nuisances,One-sigma input,Treatment
+Integrated luminosity,1,3.20%,Correlated rate
+Diphoton branching fraction,1,3.08%,Correlated rate
+ttH production,1,9.80%,Correlated rate
+tH production,1,11.96%,Correlated rate
+ggH production,1,7.42%,Correlated rate
+VBF production,1,2.12%,Correlated rate
+WH production,1,2.19%,Correlated rate
+ZH production,1,2.63%,Correlated rate
+ggZH production,1,25.00%,Correlated rate
+Finite MC yields,18,4.0–100%; ttH 9.5/6.5%,Per process and category
+Signal template shape,2,Low/high mean: -0.266/-0.136 GeV,Gaussian mean and width
+Continuum modeling bias,2,14.0 / 1.75 events,Additive signal-shaped term
+Jet energy resolution,2,Two replayed variations,Correlated yield effects
+Total,33,--,Unit-Gaussian constraints

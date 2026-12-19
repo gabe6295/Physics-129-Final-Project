@@ -1,0 +1,7 @@
+Stage,Signal,Background,Expected Z,Expected mu precision,Metric
+Diphoton only,9.979,47960.023,0.046,21.948,Counting
+Top preselection,5.902,244.134,0.376,2.679,Counting
+High BDT only,4.172,12.289,1.131,0.972,Counting
+Both BDT categories,5.902,244.134,1.137,0.967,Counting
+Mass fit (statistics only),5.940,237.813,1.336,0.856,Profile
+Mass fit (all systematics),5.940,237.813,1.132,0.972,Profile
